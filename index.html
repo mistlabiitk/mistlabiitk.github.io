@@ -258,6 +258,22 @@ img.anim{width:100%;height:auto;display:block}
 @media (max-width:560px){.plist li.has-fig{grid-template-columns:40px minmax(0,1fr)}}
 .c-links a.c-red{color:#cc0000;border-color:#cc0000}
 .c-links a.c-red:hover{background:#cc0000;color:#fff}
+.c-links a.c-green{color:#16803c;border-color:#16803c}
+.c-links a.c-green:hover{background:#16803c;color:#fff}
+.sims{padding:clamp(40px,6vw,72px) 0 clamp(56px,8vw,96px)}
+.crumb{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin:0 0 8px;font-size:.95rem}
+.crumb a{font-weight:600;text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.crumb span{color:var(--muted)}
+.sim-group{margin-top:40px}
+.sim-group h2{font-weight:800;font-size:1.2rem;letter-spacing:-.02em;margin:0 0 14px}
+.sim-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.sim{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:104px;padding:18px 46px 16px 18px;border:1px solid var(--rule);border-radius:12px;text-decoration:none;color:var(--ink);background:var(--paper);transition:border-color .15s,box-shadow .15s,transform .15s}
+.sim:hover{border-color:var(--janus);box-shadow:0 6px 18px rgba(31,79,216,.12);transform:translateY(-2px)}
+.sim-t{font-weight:700;line-height:1.35;letter-spacing:-.01em}
+.sim-h{font-size:.8rem;color:var(--muted)}
+.sim-go{position:absolute;top:14px;right:16px;color:var(--janus);font-size:1.15rem;line-height:1}
+@media (prefers-reduced-motion:reduce){.sim{transition:none}.sim:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -612,10 +628,10 @@ img.anim{width:100%;height:auto;display:block}
     <article class="course">
       <p class="c-code">CHE611</p>
       <div><h2>Transport Phenomena</h2><p class="c-term">[2024-2026 Odd]</p>
-        <p class="c-links"><a href="https://heat-simulations.vercel.app/" target="_blank" rel="noopener">Interactive Simulations</a><a class="c-red" href="https://www.youtube.com/@AC-MisT" target="_blank" rel="noopener">Lectures</a></p>
+        <p class="c-links"><a href="#/simulations">Interactive Simulations</a><a class="c-red" href="https://www.youtube.com/@AC-MisT" target="_blank" rel="noopener">Lectures</a><a class="c-green" href="https://phenomenal-transport-the-game.netlify.app" target="_blank" rel="noopener">Phenomenal Transport</a></p>
         <div class="pdfbox">
           <div class="pdfbar"><span>Commentary</span><button class="pdf-expand" type="button" aria-expanded="false">Expand</button></div>
-          <div class="pdfscroll" tabindex="0" aria-label="Commentary, PDF pages"><img loading="lazy" alt="Commentary, page 1 of 5" src="assets/pg-1.webp"><img loading="lazy" alt="Commentary, page 2 of 5" src="assets/pg-2.webp"><img loading="lazy" alt="Commentary, page 3 of 5" src="assets/pg-3.webp"><img loading="lazy" alt="Commentary, page 4 of 5" src="assets/pg-4.webp"><img loading="lazy" alt="Commentary, page 5 of 5" src="assets/pg-5.webp"></div>
+          <div class="pdfscroll" tabindex="0" aria-label="Commentary, PDF pages"><img loading="lazy" alt="Commentary, page 1 of 5" src="assets/cm-1.webp"><img loading="lazy" alt="Commentary, page 2 of 5" src="assets/cm-2.webp"><img loading="lazy" alt="Commentary, page 3 of 5" src="assets/cm-3.webp"><img loading="lazy" alt="Commentary, page 4 of 5" src="assets/cm-4.webp"><img loading="lazy" alt="Commentary, page 5 of 5" src="assets/cm-5.webp"></div>
         </div>
       </div>
     </article>
@@ -623,6 +639,42 @@ img.anim{width:100%;height:auto;display:block}
       <p class="c-code">CHE212</p>
       <div><h2>Heat Transfer</h2><p class="c-term">[2023-2026 Even Semester]</p></div>
     </article>
+  </div></section>
+</div>
+<div class="page" data-page="simulations" data-title="MisT Lab | Interactive Simulations" hidden>
+  <section class="hero small" aria-labelledby="h1-sims">
+    <div class="channel">
+      <div class="wall t" aria-hidden="true"></div>
+      <canvas class="flow" aria-hidden="true"></canvas>
+      <div class="hero-text"><div class="wrap"><h1 id="h1-sims">Interactive Simulations</h1></div></div>
+      <div class="wall b" aria-hidden="true"></div>
+    </div>
+  </section>
+  <section class="sims"><div class="wrap">
+    <p class="crumb"><a href="#/teaching">&larr; Teaching &amp; Resources</a><span>CHE611: Transport Phenomena</span></p>
+    <section class="sim-group"><h2>Kinematics and conservation</h2><div class="sim-grid">
+      <a class="sim" href="https://contour-intro.netlify.app/" target="_blank" rel="noopener"><span class="sim-t">Contours in two contexts</span><span class="sim-h">contour-intro.netlify.app</span><span class="sim-go" aria-hidden="true">&#8599;</span></a>
+      <a class="sim" href="https://acceleration-two-kind.netlify.app/" target="_blank" rel="noopener"><span class="sim-t">Two ways a fluid accelerates</span><span class="sim-h">acceleration-two-kind.netlify.app</span><span class="sim-go" aria-hidden="true">&#8599;</span></a>
+      <a class="sim" href="https://rtt-visual.netlify.app/" target="_blank" rel="noopener"><span class="sim-t">Reynolds transport theorem, 3D material volume</span><span class="sim-h">rtt-visual.netlify.app</span><span class="sim-go" aria-hidden="true">&#8599;</span></a>
+      <a class="sim" href="https://incompress.netlify.app/" target="_blank" rel="noopener"><span class="sim-t">Incompressible flow does not imply uniform or constant density</span><span class="sim-h">incompress.netlify.app</span><span class="sim-go" aria-hidden="true">&#8599;</span></a>
+    </div></section>
+    <section class="sim-group"><h2>Unsteady viscous flows</h2><div class="sim-grid">
+      <a class="sim" href="https://shear-osc3.netlify.app/" target="_blank" rel="noopener"><span class="sim-t">Oscillatory shear flow, viscous time scale</span><span class="sim-h">shear-osc3.netlify.app</span><span class="sim-go" aria-hidden="true">&#8599;</span></a>
+      <a class="sim" href="https://shear-osc.netlify.app/" target="_blank" rel="noopener"><span class="sim-t">Oscillatory pressure-driven flow, viscous time scale</span><span class="sim-h">shear-osc.netlify.app</span><span class="sim-go" aria-hidden="true">&#8599;</span></a>
+    </div></section>
+    <section class="sim-group"><h2>Low Reynolds number flows</h2><div class="sim-grid">
+      <a class="sim" href="https://stokes-uniform.netlify.app/" target="_blank" rel="noopener"><span class="sim-t">Stokes flow past a sphere</span><span class="sim-h">stokes-uniform.netlify.app</span><span class="sim-go" aria-hidden="true">&#8599;</span></a>
+      <a class="sim" href="https://rotating-sphere.netlify.app/" target="_blank" rel="noopener"><span class="sim-t">Rotating sphere: velocity field at different planes</span><span class="sim-h">rotating-sphere.netlify.app</span><span class="sim-go" aria-hidden="true">&#8599;</span></a>
+      <a class="sim" href="https://taylor-gi.netlify.app/" target="_blank" rel="noopener"><span class="sim-t">Taylor&rsquo;s experiment and two types of deviations</span><span class="sim-h">taylor-gi.netlify.app</span><span class="sim-go" aria-hidden="true">&#8599;</span></a>
+    </div></section>
+    <section class="sim-group"><h2>Boundary layers</h2><div class="sim-grid">
+      <a class="sim" href="https://blasius.netlify.app/" target="_blank" rel="noopener"><span class="sim-t">Blasius boundary layer</span><span class="sim-h">blasius.netlify.app</span><span class="sim-go" aria-hidden="true">&#8599;</span></a>
+      <a class="sim" href="https://bl-separation.netlify.app/" target="_blank" rel="noopener"><span class="sim-t">Boundary layer under accelerating or decelerating outer flow</span><span class="sim-h">bl-separation.netlify.app</span><span class="sim-go" aria-hidden="true">&#8599;</span></a>
+      <a class="sim" href="https://tbl-cbl.netlify.app/" target="_blank" rel="noopener"><span class="sim-t">Thermal boundary layer on a flat plate</span><span class="sim-h">tbl-cbl.netlify.app</span><span class="sim-go" aria-hidden="true">&#8599;</span></a>
+    </div></section>
+    <section class="sim-group"><h2>Heat transfer</h2><div class="sim-grid">
+      <a class="sim" href="https://heat-simulations.vercel.app/" target="_blank" rel="noopener"><span class="sim-t">Heat transfer simulations</span><span class="sim-h">heat-simulations.vercel.app</span><span class="sim-go" aria-hidden="true">&#8599;</span></a>
+    </div></section>
   </div></section>
 </div>
 <div class="page" data-page="encouragements" data-title="MisT Lab | Encouragements" hidden>
@@ -743,7 +795,7 @@ img.anim{width:100%;height:auto;display:block}
     var shown = null;
     pages.forEach(function(p){ var on = p.getAttribute('data-page') === name; p.hidden = !on; if (on) shown = p; });
     if (!shown) { shown = pages[0]; shown.hidden = false; name = 'home'; }
-    navLinks.forEach(function(a){ if (a.getAttribute('data-route') === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    navLinks.forEach(function(a){ if (a.getAttribute('data-route') === (name === 'simulations' ? 'teaching' : name)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     document.title = shown.getAttribute('data-title') || document.title;
     resizeAll();
     if (!keepScroll) window.scrollTo(0, 0);
