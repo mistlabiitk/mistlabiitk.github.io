@@ -274,6 +274,15 @@ img.anim{width:100%;height:auto;display:block}
 .sim-h{font-size:.8rem;color:var(--muted)}
 .sim-go{position:absolute;top:14px;right:16px;color:var(--janus);font-size:1.15rem;line-height:1}
 @media (prefers-reduced-motion:reduce){.sim{transition:none}.sim:hover{transform:none}}
+.c-links a.c-black{color:#111827;border-color:#111827}
+.c-links a.c-black:hover{background:#111827;color:#fff}
+.pyq-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:36px 32px;margin-top:32px}
+.pyq-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.pyq-head h2{margin:0;font-weight:800;font-size:1.15rem;letter-spacing:-.02em;line-height:1.3}
+.pyq-meta{margin:4px 0 0;font-size:.88rem;color:var(--muted)}
+.pyq-open{flex:none;font-weight:600;font-size:.85rem;color:#111827;border:1.5px solid #111827;border-radius:999px;padding:5px 14px;text-decoration:none;white-space:nowrap}
+.pyq-open:hover{background:#111827;color:#fff}
+.pyq-card .pdfbox{max-width:none;margin-top:14px}
 </style>
 </head>
 <body>
@@ -637,7 +646,9 @@ img.anim{width:100%;height:auto;display:block}
     </article>
     <article class="course">
       <p class="c-code">CHE212</p>
-      <div><h2>Heat Transfer</h2><p class="c-term">[2023-2026 Even Semester]</p></div>
+      <div><h2>Heat Transfer</h2><p class="c-term">[2023-2026 Even Semester]</p>
+        <p class="c-links"><a class="c-black" href="#/pyq">PYQ</a></p>
+      </div>
     </article>
   </div></section>
 </div>
@@ -675,6 +686,56 @@ img.anim{width:100%;height:auto;display:block}
     <section class="sim-group"><h2>Heat transfer</h2><div class="sim-grid">
       <a class="sim" href="https://heat-simulations.vercel.app/" target="_blank" rel="noopener"><span class="sim-t">Heat transfer simulations</span><span class="sim-h">heat-simulations.vercel.app</span><span class="sim-go" aria-hidden="true">&#8599;</span></a>
     </div></section>
+  </div></section>
+</div>
+<div class="page" data-page="pyq" data-title="MisT Lab | CHE212 Previous Year Questions" hidden>
+  <section class="hero small" aria-labelledby="h1-pyq">
+    <div class="channel">
+      <div class="wall t" aria-hidden="true"></div>
+      <canvas class="flow" aria-hidden="true"></canvas>
+      <div class="hero-text"><div class="wrap"><h1 id="h1-pyq">Previous Year Questions</h1></div></div>
+      <div class="wall b" aria-hidden="true"></div>
+    </div>
+  </section>
+  <section class="sims"><div class="wrap">
+    <p class="crumb"><a href="#/teaching">&larr; Teaching &amp; Resources</a><span>CHE212: Heat Transfer</span></p>
+    <div class="pyq-grid">
+      <article class="pyq-card">
+        <div class="pyq-head"><div><h2>End Semester Examination (2026)</h2><p class="pyq-meta">60 marks, with solutions &middot; 14 pages</p></div><a class="pyq-open" href="assets/pyq-endsem-2026.pdf" target="_blank" rel="noopener">Open PDF</a></div>
+        <div class="pdfbox">
+          <div class="pdfbar"><span>End Semester Examination (2026)</span><button class="pdf-expand" type="button" aria-expanded="false">Expand</button></div>
+          <div class="pdfscroll" tabindex="0" aria-label="End Semester Examination (2026), PDF pages"><img loading="lazy" alt="End Semester Examination (2026), page 1 of 14" src="assets/pyq-endsem-2026-1.webp"><img loading="lazy" alt="End Semester Examination (2026), page 2 of 14" src="assets/pyq-endsem-2026-2.webp"><img loading="lazy" alt="End Semester Examination (2026), page 3 of 14" src="assets/pyq-endsem-2026-3.webp"><img loading="lazy" alt="End Semester Examination (2026), page 4 of 14" src="assets/pyq-endsem-2026-4.webp"><img loading="lazy" alt="End Semester Examination (2026), page 5 of 14" src="assets/pyq-endsem-2026-5.webp"><img loading="lazy" alt="End Semester Examination (2026), page 6 of 14" src="assets/pyq-endsem-2026-6.webp"><img loading="lazy" alt="End Semester Examination (2026), page 7 of 14" src="assets/pyq-endsem-2026-7.webp"><img loading="lazy" alt="End Semester Examination (2026), page 8 of 14" src="assets/pyq-endsem-2026-8.webp"><img loading="lazy" alt="End Semester Examination (2026), page 9 of 14" src="assets/pyq-endsem-2026-9.webp"><img loading="lazy" alt="End Semester Examination (2026), page 10 of 14" src="assets/pyq-endsem-2026-10.webp"><img loading="lazy" alt="End Semester Examination (2026), page 11 of 14" src="assets/pyq-endsem-2026-11.webp"><img loading="lazy" alt="End Semester Examination (2026), page 12 of 14" src="assets/pyq-endsem-2026-12.webp"><img loading="lazy" alt="End Semester Examination (2026), page 13 of 14" src="assets/pyq-endsem-2026-13.webp"><img loading="lazy" alt="End Semester Examination (2026), page 14 of 14" src="assets/pyq-endsem-2026-14.webp"></div>
+        </div>
+      </article>
+      <article class="pyq-card">
+        <div class="pyq-head"><div><h2>Mid Semester Examination</h2><p class="pyq-meta">40 marks, with solutions &middot; 10 pages</p></div><a class="pyq-open" href="assets/pyq-midsem-40.pdf" target="_blank" rel="noopener">Open PDF</a></div>
+        <div class="pdfbox">
+          <div class="pdfbar"><span>Mid Semester Examination</span><button class="pdf-expand" type="button" aria-expanded="false">Expand</button></div>
+          <div class="pdfscroll" tabindex="0" aria-label="Mid Semester Examination, PDF pages"><img loading="lazy" alt="Mid Semester Examination, page 1 of 10" src="assets/pyq-midsem-40-1.webp"><img loading="lazy" alt="Mid Semester Examination, page 2 of 10" src="assets/pyq-midsem-40-2.webp"><img loading="lazy" alt="Mid Semester Examination, page 3 of 10" src="assets/pyq-midsem-40-3.webp"><img loading="lazy" alt="Mid Semester Examination, page 4 of 10" src="assets/pyq-midsem-40-4.webp"><img loading="lazy" alt="Mid Semester Examination, page 5 of 10" src="assets/pyq-midsem-40-5.webp"><img loading="lazy" alt="Mid Semester Examination, page 6 of 10" src="assets/pyq-midsem-40-6.webp"><img loading="lazy" alt="Mid Semester Examination, page 7 of 10" src="assets/pyq-midsem-40-7.webp"><img loading="lazy" alt="Mid Semester Examination, page 8 of 10" src="assets/pyq-midsem-40-8.webp"><img loading="lazy" alt="Mid Semester Examination, page 9 of 10" src="assets/pyq-midsem-40-9.webp"><img loading="lazy" alt="Mid Semester Examination, page 10 of 10" src="assets/pyq-midsem-40-10.webp"></div>
+        </div>
+      </article>
+      <article class="pyq-card">
+        <div class="pyq-head"><div><h2>Mid Semester Examination</h2><p class="pyq-meta">50 marks, question paper &middot; 5 pages</p></div><a class="pyq-open" href="assets/pyq-midsem-50.pdf" target="_blank" rel="noopener">Open PDF</a></div>
+        <div class="pdfbox">
+          <div class="pdfbar"><span>Mid Semester Examination</span><button class="pdf-expand" type="button" aria-expanded="false">Expand</button></div>
+          <div class="pdfscroll" tabindex="0" aria-label="Mid Semester Examination, PDF pages"><img loading="lazy" alt="Mid Semester Examination, page 1 of 5" src="assets/pyq-midsem-50-1.webp"><img loading="lazy" alt="Mid Semester Examination, page 2 of 5" src="assets/pyq-midsem-50-2.webp"><img loading="lazy" alt="Mid Semester Examination, page 3 of 5" src="assets/pyq-midsem-50-3.webp"><img loading="lazy" alt="Mid Semester Examination, page 4 of 5" src="assets/pyq-midsem-50-4.webp"><img loading="lazy" alt="Mid Semester Examination, page 5 of 5" src="assets/pyq-midsem-50-5.webp"></div>
+        </div>
+      </article>
+      <article class="pyq-card">
+        <div class="pyq-head"><div><h2>Quiz I</h2><p class="pyq-meta">with handwritten solutions &middot; 5 pages</p></div><a class="pyq-open" href="assets/pyq-quiz-1.pdf" target="_blank" rel="noopener">Open PDF</a></div>
+        <div class="pdfbox">
+          <div class="pdfbar"><span>Quiz I</span><button class="pdf-expand" type="button" aria-expanded="false">Expand</button></div>
+          <div class="pdfscroll" tabindex="0" aria-label="Quiz I, PDF pages"><img loading="lazy" alt="Quiz I, page 1 of 5" src="assets/pyq-quiz-1-1.webp"><img loading="lazy" alt="Quiz I, page 2 of 5" src="assets/pyq-quiz-1-2.webp"><img loading="lazy" alt="Quiz I, page 3 of 5" src="assets/pyq-quiz-1-3.webp"><img loading="lazy" alt="Quiz I, page 4 of 5" src="assets/pyq-quiz-1-4.webp"><img loading="lazy" alt="Quiz I, page 5 of 5" src="assets/pyq-quiz-1-5.webp"></div>
+        </div>
+      </article>
+      <article class="pyq-card">
+        <div class="pyq-head"><div><h2>Quiz III</h2><p class="pyq-meta">question paper and annotated solutions &middot; 8 pages</p></div><a class="pyq-open" href="assets/pyq-quiz-3.pdf" target="_blank" rel="noopener">Open PDF</a></div>
+        <div class="pdfbox">
+          <div class="pdfbar"><span>Quiz III</span><button class="pdf-expand" type="button" aria-expanded="false">Expand</button></div>
+          <div class="pdfscroll" tabindex="0" aria-label="Quiz III, PDF pages"><img loading="lazy" alt="Quiz III, page 1 of 8" src="assets/pyq-quiz-3-1.webp"><img loading="lazy" alt="Quiz III, page 2 of 8" src="assets/pyq-quiz-3-2.webp"><img loading="lazy" alt="Quiz III, page 3 of 8" src="assets/pyq-quiz-3-3.webp"><img loading="lazy" alt="Quiz III, page 4 of 8" src="assets/pyq-quiz-3-4.webp"><img loading="lazy" alt="Quiz III, page 5 of 8" src="assets/pyq-quiz-3-5.webp"><img loading="lazy" alt="Quiz III, page 6 of 8" src="assets/pyq-quiz-3-6.webp"><img loading="lazy" alt="Quiz III, page 7 of 8" src="assets/pyq-quiz-3-7.webp"><img loading="lazy" alt="Quiz III, page 8 of 8" src="assets/pyq-quiz-3-8.webp"></div>
+        </div>
+      </article>
+    </div>
   </div></section>
 </div>
 <div class="page" data-page="encouragements" data-title="MisT Lab | Encouragements" hidden>
@@ -795,7 +856,7 @@ img.anim{width:100%;height:auto;display:block}
     var shown = null;
     pages.forEach(function(p){ var on = p.getAttribute('data-page') === name; p.hidden = !on; if (on) shown = p; });
     if (!shown) { shown = pages[0]; shown.hidden = false; name = 'home'; }
-    navLinks.forEach(function(a){ if (a.getAttribute('data-route') === (name === 'simulations' ? 'teaching' : name)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    navLinks.forEach(function(a){ if (a.getAttribute('data-route') === ((name === 'simulations' || name === 'pyq') ? 'teaching' : name)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     document.title = shown.getAttribute('data-title') || document.title;
     resizeAll();
     if (!keepScroll) window.scrollTo(0, 0);
